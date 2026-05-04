@@ -37,8 +37,8 @@ To account for the inherent randomness in stochastic mutation and sequence sampl
 
 ### 3.1 Figure 1: The Algorithmic Map (Density vs. Invariance)
 Figure 1 maps our samples onto a topology defined by algorithmic density (x-axis) and structural invariance (y-axis). 
-- **The Functional Cluster**: SARS-CoV-2 and Human GAPDH are tightly clustered at the high-density edge (~0.34). Their close proximity, despite being from wildly different biological domains, suggest a convergent evolutionary optimization. 
-- **The Redundant Buffer**: The non-coding slice (Chr22) sits in a "low-density valley" (~0.19). It is significantly more reducible than coding regions, yet maintains a higher structural peak due to its repetitive nature.
+- **The Functional Cluster**: SARS-CoV-2, Human GAPDH, and the Fruit Fly *white* gene are all tightly clustered at the high-density edge (~0.34). Their close proximity across wildly different biological domains (Viral, Mammalian, Insect) suggests a convergent evolutionary optimization.
+- **The Redundant Buffer**: The non-coding slices (Human Chr22 and Fruit Fly Chr2L) sit in lower-density regions compared to coding regions. Note that the Fruit Fly slice is significantly denser (~0.31) than the Human slice (~0.19), yet both remain distinct from the functional cluster.
 - **The Noise Floor**: Pure stochastic noise defines the limit of algorithmic density. Note how the error bars for functional logic are narrow, indicating that their "position" in the Ruliad is highly specific and stable.
 
 ### 3.2 Figure 2: Structural Persistence (The Decay of Logic)
@@ -64,7 +64,8 @@ Because these programs are so dense, they are structurally rigid. They cannot be
 
 ## 5. Conclusion
 
-By mapping the algorithmic density and structural invariance of the human and viral genomes, we have identified a universal signature of evolved information. Functional systems are characterized by a state of near-maximum density that remains structurally distinct from noise. This framework provides a new metric for assessing the integrity of genomic data and the efficiency of artificial learning systems.
+By mapping the algorithmic density and structural invariance of viral, human, and insect (Fruit Fly) genomes, we have identified a universal signature of evolved information. Functional systems across species are characterized by a state of near-maximum density that remains structurally distinct from noise.
+ This framework provides a new metric for assessing the integrity of genomic data and the efficiency of artificial learning systems.
 
 ---
 *End of Paper*

@@ -103,8 +103,12 @@ print("The findings are preliminary and intended as a proof-of-concept for the '
 sars_seq = parse_fasta('biological_reducibility/data/sars_cov_2.fasta')
 gapdh_seq = parse_fasta('biological_reducibility/data/human_gapdh.fasta')
 chr22_seq = parse_fasta('biological_reducibility/data/human_chr22_slice.fasta')
+fly_white_seq = parse_fasta('biological_reducibility/data/fly_white_gene.fasta')
+fly_chr2L_seq = parse_fasta('biological_reducibility/data/fly_chr2L_slice.fasta')
 
-L_std = min(len(sars_seq), len(gapdh_seq), len(chr22_seq))
+L_std = min(len(sars_seq), len(gapdh_seq), len(chr22_seq), len(fly_white_seq), len(fly_chr2L_seq))
+print(f"Normalizing all sequences to {L_std} bp for fair comparison.\n")
+
 def get_sample(seq): return seq[:L_std]
 
 # Designed Logic (Human Text)
@@ -119,6 +123,8 @@ sequences = {
     "SARS-CoV-2": get_sample(sars_seq),
     "Human GAPDH": get_sample(gapdh_seq),
     "Human Chr22 (NC)": get_sample(chr22_seq),
+    "Fruit Fly White Gene": get_sample(fly_white_seq),
+    "Fruit Fly Chr2L (NC)": get_sample(fly_chr2L_seq),
     "Designed Logic (Text)": designed_seq,
     "Random Noise": generate_random_dna(L_std),
     "Periodic": generate_periodic_dna(L_std)
@@ -138,3 +144,5 @@ for name, seq in sequences.items():
 sars_mut = run_mutation_sensitivity_test("SARS-CoV-2", get_sample(sars_seq))
 gapdh_mut = run_mutation_sensitivity_test("Human GAPDH", get_sample(gapdh_seq))
 chr22_mut = run_mutation_sensitivity_test("Human Chr22 (NC)", get_sample(chr22_seq))
+fly_white_mut = run_mutation_sensitivity_test("Fruit Fly White Gene", get_sample(fly_white_seq))
+fly_chr2L_mut = run_mutation_sensitivity_test("Fruit Fly Chr2L (NC)", get_sample(fly_chr2L_seq))

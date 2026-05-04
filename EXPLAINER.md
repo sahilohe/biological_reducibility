@@ -35,7 +35,7 @@ We took the DNA and "mutated" it (changed letters randomly) to see how fast the 
 ## 📊 What We Discovered
 We mapped everything on a graph, and here is what it told us:
 
-*   **Viruses & Human Genes**: They are "Pro Gamers." They use every single letter to do a job. They are super efficient and very dense.
+*   **Viruses, Human Genes, & Fruit Fly Genes**: They are all "Pro Gamers." Even though a virus, a human, and a fly are totally different, their coding DNA is packed with the same insane efficiency. They all use the same "Secret Math" to stay alive.
 *   **Junk DNA**: It’s like "The Lazy Student." It has lots of repeats and is very easy to compress. It doesn't have the "Hard-to-Vary" signature of a real gene.
 *   **Random Noise**: It’s just... nothing. It’s dense, but it has no "echo" and no logic.
 

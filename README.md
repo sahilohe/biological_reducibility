@@ -8,7 +8,7 @@ This is a **"vibe-research"** project. The primary goal is for the author (**Sah
 While the data and metrics are real and replicable, the conclusions are exploratory and intended to showcase a workflow where human intuition and AI-driven execution collaborate to build a self-contained research artifact.
 
 ## 🧬 Project Overview
-The research focuses on the concept of **Structural Invariance**. It tests the conjecture that functional biological programs (like viruses and human genes) are optimized to a point of near-maximum algorithmic density—making them look like noise but behaving like rigid, "hard-to-vary" code.
+The research focuses on the concept of **Structural Invariance**. It tests the conjecture that functional biological programs (like viruses, human genes, and fruit fly genes) are optimized to a point of near-maximum algorithmic density—making them look like noise but behaving like rigid, "hard-to-vary" code.
 
 ### Key Components:
 - **`analyze_reducibility.py`**: The main Python engine for calculating information metrics.
